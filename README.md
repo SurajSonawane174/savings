@@ -10,8 +10,5 @@ Needs Node 20.6 or newer.
 
 Development (macOS/Linux): `npm run dev`, then open the Vite address.
 
-## Going live
-- Serve it over HTTPS through one reverse proxy and set `COOKIE_SECURE=true` in `.env`.
-- Use a host with a persistent disk, or your data is lost on redeploy.
-- Back up with the app stopped by copying the whole `data/` folder.
-- To change the password, run `npm run setup` again and restart (this also resets PORT and COOKIE_SECURE).
+## Going live on Vercel
+Set ADMIN_USERNAME, ADMIN_HASH, JWT_SECRET, COOKIE_SECURE=true, TURSO_DATABASE_URL and TURSO_AUTH_TOKEN as environment variables.
